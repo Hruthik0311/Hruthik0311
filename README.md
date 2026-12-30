@@ -10,6 +10,8 @@
 
 <img src="cards/about.svg" width="100%" alt="Studying B.Tech CSE, AI and ML at HITS Chennai, 2023 to 2027. Exchange at Kwangwoon University, Seoul, 2025 to 2026. Working as an AI/Tech intern. Research: responsible AI, fairness, explainability. Languages: English, Tamil, basic Korean.">
 
+<img src="dist/github-jet.svg" width="100%" alt="A jet flies over my GitHub contribution calendar and hits the busiest days.">
+
 ### Projects
 
 Most of these repositories are private while I tidy them up.

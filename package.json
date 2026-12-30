@@ -1,0 +1,6 @@
+{
+  "name": "github-jet",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node generate.mjs" }
+}
